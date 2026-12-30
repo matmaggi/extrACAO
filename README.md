@@ -26,6 +26,7 @@ O ExtrAÇÃO encontra as legendas gravadas na imagem, marca os tempos de entrada
 - **Gemini 3.5 Flash-Lite** (recomendado), 3.1 Flash-Lite, 3.8 Flash ou outro modelo do Gemini. Se um dos Flash-Lite falhar ou ficar sem cota, a página passa sozinha para o outro.
 - **Local (no seu PC):** Tesseract, sem custo e sem enviar nada para a internet, mas com bem mais erros, sobretudo em fundo claro ou movimentado.
 - **Plano grátis:** com uma chave grátis do Gemini, são 500 pedidos por dia em cada Flash-Lite, e cada pedido lê até 40 recortes. Num teste, um episódio de 45 minutos usou 50 pedidos. A página mostra quantos já foram feitos no dia. Os limites são do Google e podem mudar.
+- **Recortes trocados:** às vezes a IA devolve o texto de uma legenda no lugar de outra. A página desconfia quando o texto não combina com o recorte e relê aquele trecho sozinha, em pedidos menores.
 - Custo estimado exibido antes de extrair, com a data dos preços de referência, e o valor calculado pelo uso real no fim.
 - **Cancelar** a extração a qualquer momento (o que já foi enviado ao Google pode ser cobrado).
 - **Continuar leitura:** se a leitura parar no meio, por cota ou internet, ela segue de onde parou, sem varrer o vídeo de novo.
@@ -42,8 +43,9 @@ O ExtrAÇÃO encontra as legendas gravadas na imagem, marca os tempos de entrada
 - **Atalhos de teclado** (Alt = Option no Mac): Alt+P tocar/pausar, Alt+R ouvir a legenda, Alt+I e Alt+O marcar início e fim no tempo atual, Alt+S dividir no tempo atual, Alt+U unir com a próxima, Alt+↑/↓ legenda anterior/próxima, Alt+J/L voltar/avançar 2 s, Alt+, e Alt+. voltar/avançar 1 quadro.
 - **↩ Desfazer** até 100 passos (também com Ctrl+Z fora dos campos de texto).
 - **Trabalhos salvos:** cada vídeo vira um trabalho guardado no navegador, com as legendas e os recortes, salvo sozinho enquanto você edita. Dá para reabrir ou excluir quando quiser. O vídeo não é guardado: para vê-lo de novo, carregue-o outra vez.
-- No trabalho aberto, sem gastar pedidos:
+- No trabalho aberto (só o **Reler trocados** gasta pedidos):
   - **Conferir com o Tesseract:** confere legendas já extraídas (só hebraico).
+  - **Reler trocados:** procura legendas com o texto de outro momento do vídeo, relê só esses trechos no Gemini e remonta a lista, substituindo as edições feitas à mão.
   - **Remontar legendas:** refaz a lista a partir das leituras salvas e substitui as edições feitas à mão.
   - **Baixar diagnóstico:** gera um arquivo com tempos, textos e parte dos recortes, para investigar erros.
 
