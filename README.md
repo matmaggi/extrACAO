@@ -66,3 +66,4 @@ Use só com vídeos que você tem direito de legendar.
 
 ## Créditos
 A lista de palavras usada na conferência do hebraico vem do [FrequencyWords](https://github.com/hermitdave/FrequencyWords), de Hermit Dave (CC BY-SA 4.0).
+
