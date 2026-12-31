@@ -9,7 +9,7 @@ O ExtrAÇÃO encontra as legendas gravadas na imagem, marca os tempos de entrada
 ### Vídeo
 - Aceita MP4, MOV, MKV e WebM. Se o navegador não abrir o vídeo (AVI, WMV ou H.265 sem suporte), converta para MP4 H.264, por exemplo no HandBrake.
 - **Fila de vídeos:** escolha ou arraste vários de uma vez. Eles são extraídos um de cada vez, com a mesma região, idioma e opções. Se a cota grátis acabar no meio, os demais ainda são varridos, e depois falta só a leitura.
-- **Predefinições:** guarde a região, o idioma, os nomes e termos e as opções de detecção de uma série, para não refazer tudo a cada episódio. A chave não entra.
+- **Predefinições:** guarde a região, o idioma, os nomes e termos, as opções de detecção e a conferência de uma série, para não refazer tudo a cada episódio. A chave não entra.
 - Mais de 35 idiomas, com detecção automática.
 - Campo de **nomes e termos** opcional, para ajudar a leitura. Palavras quase iguais às da lista são apontadas, com a troca pronta.
 - Campos de **início e fim**, para extrair só um trecho ou testar antes do vídeo inteiro.
